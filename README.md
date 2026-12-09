@@ -10,7 +10,7 @@
 
 - 💻 3 years of commercial experience building and maintaining web applications
 - 🧩 I work across the stack on user-facing features, REST APIs, and service integrations
-- 🎓 Undergraduate in BSc (Hons) Computer Science
+- 🎓 BSc (Hons) Computer Science
 - 📍 Based in Sri Lanka; open to software engineering opportunities locally and internationally
 
 ## Tech stack
